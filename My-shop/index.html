@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FanMilk Ghana | Official Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container nav-content">
+      <div class="brand">
+    <img src="logo.jpg" alt="FanMilk Logo" class="logo">
+   
+</div>
+        <nav class="nav-links">
+            <a href="#catalog">Shop Products</a>
+            <a href="#event-booking">Event Vendors</a>
+        </nav>
+
+        <button class="cart-btn" id="openCartBtn">
+            🛒 Cart (<span id="cartCount">0</span>)
+        </button>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+            <span class="pill">❄️ Cold-chain delivery available</span>
+
+            <h1>Refreshment Delivered Straight to Your Doorstep</h1>
+
+            <p>
+                Enjoy your favourite FanMilk products delivered fresh
+                and chilled right to your home.
+            </p>
+
+            <a href="#catalog" class="btn-primary">Order Now</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="FANMILK-840x480.jpg" alt="FanMilk products">
+        </div>
+
+    </div>
+</section>
+<!-- PRODUCTS -->
+<main class="container section" id="catalog">
+
+    <div class="section-header">
+        <h2>Our Chilled Catalog</h2>
+    </div>
+    
+
+    <div class="filters" id="categoryFilters">
+        <button class="filter-btn active" data-category="all">All Products</button>
+        <button class="filter-btn" data-category="ice-cream">ICE CREAM</button>
+        <button class="filter-btn" data-category="frozen-yoghurt">FROZEN YOGHURT</button>
+        <button class="filter-btn" data-category="frozen-dairy-drinks">FROZEN DAIRY DRINKS</button>
+        <button class="filter-btn" data-category="frozen-fruit-treats">FROZEN FRUIT TREATS</button>
+
+    </div>
+    <div class="product-grid" id="productGrid">
+   
+
+
+        <!-- ICE CREAM -->
+
+        <div class="product-card" data-category="ice-cream"
+             data-id="1" data-name="FanIce Vanilla" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="fanice vanilla ponch.jpg" alt="FanIce Vanilla">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Vanilla</h3>
+                <p class="product-size">145ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(1)">+ Add</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="frozen-yoghurt"
+             data-id="2" data-name="FanYogo Strawberry" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="fanyogo.jpg" alt="FanYogo Strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">FanYogo Strawberry</h3>
+                <p class="product-size">145ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(2)">+ Add</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="frozen-dairy-drinks"
+             data-id="3" data-name="FanYogo Chocolate" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="fanchoco.jpg" alt="FanChoco">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Dairy Drinks</span>
+                <h3 class="product-title">FanChoco</h3>
+                <p class="product-size">145ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+            <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Strawberry" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="vanila150.jpg" alt="FanIce vanilla">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Vanilla</h3>
+                <p class="product-size">150ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵6.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+
+           <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Strawberry" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="choco150.jpg" alt="FanIce strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Chocolate</h3>
+                <p class="product-size">150ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵6.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+       <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Strawberry" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="strayberry150.jpg" alt="FanIce strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Chocolate</h3>
+                <p class="product-size">150ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵6.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+
+         <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Chocolate" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="vanila250.jpg" alt="FanIce Vanilla">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Vanilla</h3>
+                <p class="product-size">250ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Chocolate" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="icechoco 250.jpg" alt="FanIce Chocolate">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Chocolate</h3>
+                <p class="product-size">250ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Chocolate" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="berry250.jpg" alt="FanIce Strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Strawberry</h3>
+                <p class="product-size">250ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+        <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Vanilla" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="vanila500.jpg" alt="FanIce Vanilla">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Vanilla</h3>
+                <p class="product-size">500ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵22.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Chocolate" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="choco500.jpg" alt="FanIce Chocolate">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Chocolate</h3>
+                <p class="product-size">500ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵22.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce Strawberry" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="berry500.jpg" alt="FanIce Strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Strawberry</h3>
+                <p class="product-size">500ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵22.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="ice-cream"
+             data-id="3" data-name="FanIce American Vanilla" data-size="145ml"
+             data-price="5">
+            <div class="product-visual">
+                <img src="american500.jpg" alt="FanIce American Vanilla">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce American Vanilla</h3>
+                <p class="product-size">500ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵27.00</span>
+                <button class="add-btn" onclick="addToCart(3)">+ Add</button>
+            </div>
+        </div>
+      
+        <div class="product-card" data-category="ice-cream"
+             data-id="4" data-name="FanIce Family Vanilla" data-size="1L"
+             data-price="38">
+            <div class="product-visual">
+                <img src="family.jpg" alt="FanIce Family Vanilla">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Family Vanilla</h3>
+                <p class="product-size">1L Tub</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵38.00</span>
+                <button class="add-btn" onclick="addToCart(4)">+ Add</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="ice-cream"
+             data-id="5" data-name="FanIce Family Strawberry" data-size="1L"
+             data-price="38">
+            <div class="product-visual">
+                <img src="FanIce Family Strawberry.jpg" alt="FanIce Family Strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Family Strawberry</h3>
+                <p class="product-size">1L Tub</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵38.00</span>
+                <button class="add-btn" onclick="addToCart(5)">+ Add</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="ice-cream"
+             data-id="6" data-name="FanIce Family Chocolate" data-size="1L"
+             data-price="38">
+            <div class="product-visual">
+                <img src="FanIce Family choco.jpg" alt="FanIce Family Chocolate">
+           
+            </div>
+            <div>
+                <span class="product-tag">Ice Cream</span>
+                <h3 class="product-title">FanIce Family Chocolate</h3>
+                <p class="product-size">1L Tub</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵38.00</span>
+                <button class="add-btn" onclick="addToCart(6)">+ Add</button>
+            </div>
+        </div>
+        
+
+
+        <!-- FROZEN YOGHOURT -->
+
+        
+
+        <div class="product-card" data-category="frozen-yoghurt"
+             data-id="12" data-name="SuperYogo Lemon" data-size="Pack"
+             data-price="5">
+            <div class="product-visual">
+                <img src="superYogo.jpg" alt="SuperYogo Strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">SuperYogo Lemon</h3>
+                <p class="product-size">180ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(12)">+ Add</button>
+            </div>
+        </div>
+        <div class="product-card" data-category="frozen-yoghurt"
+             data-id="12" data-name="SuperYogo Lemon" data-size="Pack"
+             data-price="5">
+            <div class="product-visual">
+                <img src="super2.jpg" alt="SuperYogo Strawberry">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">SuperYogo Sweet and Plain Skimmed Yoghurt</h3>
+                <p class="product-size">180ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(12)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="frozen-yoghurt"
+             data-id="15" data-name="FanDango Citrus" data-size="180ml"
+             data-price="4">
+            <div class="product-visual">
+                <img src="mango.jpg" alt="FanDango Citrus">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">FanYogo Mango and Passion</h3>
+                <p class="product-size">180ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵4.00</span>
+                <button class="add-btn" onclick="addToCart(15)">+ Add</button>
+            </div>
+        </div>
+
+        <!-- FROZEN DAIRY DRINKS -->
+
+         
+        <div class="product-card" data-category="frozen-dairy-drinks"
+             data-id="14" data-name="FanVanille" data-size="Pack"
+             data-price="5">
+            <div class="product-visual">
+                <img src="FanMax.jpg" alt="FanVanille">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Dairy Drinks</span>
+                <h3 class="product-title">FanMax Strawberry</h3>
+                <p class="product-size">330ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(14)">+ Add</button>
+            </div>
+        </div>
+        
+         <div class="product-card" data-category="frozen-dairy-drinks"
+             data-id="14" data-name="FanVanille" data-size="Pack"
+             data-price="5">
+            <div class="product-visual">
+                <img src="fanMaxApple.jpg" alt="FanVanille">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Dairy Drinks</span>
+                <h3 class="product-title">FanMax Apple</h3>
+                <p class="product-size">330ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(14)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="frozen-dairy-drinks"
+             data-id="14" data-name="FanVanille" data-size="Pack"
+             data-price="5">
+            <div class="product-visual">
+                <img src="famMaxYellow.jpg" alt="FanVanille">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Dairy Drinks</span>
+                <h3 class="product-title">FanMax Vanilla</h3>
+                <p class="product-size">330ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(14)">+ Add</button>
+            </div>
+        </div>
+          <div class="product-card" data-category="frozen-dairy-drinks"
+             data-id="14" data-name="FanVanille" data-size="Pack"
+             data-price="5">
+            <div class="product-visual">
+                <img src="watermelon.jpg" alt="FanVanille">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Dairy Drinks</span>
+                <h3 class="product-title">FanMax WaterMelon</h3>
+                <p class="product-size">330ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵12.00</span>
+                <button class="add-btn" onclick="addToCart(14)">+ Add</button>
+            </div>
+        </div>
+       
+
+        <!-- FROZEN FRUIT TREATS -->
+
+       
+        <div class="product-card" data-category="frozen-fruit-treats"
+             data-id="15" data-name="FanDango Citrus" data-size="180ml"
+             data-price="4">
+            <div class="product-visual">
+                <img src="fandango180.jpg" alt="FanDango Citrus">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Fruit Treats</span>
+                <h3 class="product-title">FanDango Citrus</h3>
+                <p class="product-size">180ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵4.00</span>
+                <button class="add-btn" onclick="addToCart(15)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="frozen-fruit-treats"
+             data-id="15" data-name="FanDango Citrus" data-size="180ml"
+             data-price="4">
+            <div class="product-visual">
+                <img src="fandango120.jpg" alt="FanDango Citrus">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Fruit Treats</span>
+                <h3 class="product-title">FanDango Citrus</h3>
+                <p class="product-size">120ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵4.00</span>
+                <button class="add-btn" onclick="addToCart(15)">+ Add</button>
+            </div>
+        </div>
+        <div class="product-card" data-category="frozen-fruit-treats"
+             data-id="15" data-name="FanDango Tropical" data-size="180ml"
+             data-price="4">
+            <div class="product-visual">
+                <img src="tropical.jpg" alt="FanDango Tropical">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Fruit Treats</span>
+                <h3 class="product-title">FanDango Tropical</h3>
+                <p class="product-size">330ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(15)">+ Add</button>
+            </div>
+        </div>
+
+        <div class="product-card" data-category="frozen-yoghurt"
+             data-id="16" data-name="FanJoy Fruit Lolly" data-size="Lolly"
+             data-price="3">
+            <div class="product-visual">
+                <img src="yogo.jpg" alt="FanJoy Fruit Lolly">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">FanYogo Plain Sweetness Yoghurt</h3>
+                <p class="product-size">170ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(16)">+ Add</button>
+            </div>
+        </div>
+        
+        <div class="product-card" data-category="frozen-yoghurt"
+             data-id="16" data-name="FanJoy Fruit Lolly" data-size="Lolly"
+             data-price="3">
+            <div class="product-visual">
+                <img src="cocopine.jpg" alt="FanJoy Fruit Lolly">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">FanYogo Cocopine</h3>
+                <p class="product-size">180ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(16)">+ Add</button>
+            </div>
+        </div>
+         <div class="product-card" data-category="frozen-yoghurt"
+             data-id="16" data-name="FanJoy Fruit Lolly" data-size="Lolly"
+             data-price="3">
+            <div class="product-visual">
+                <img src="banana.jpg" alt="FanJoy Fruit Lolly">
+            </div>
+            <div>
+                <span class="product-tag">Frozen Yoghurt</span>
+                <h3 class="product-title">FanYogo Punky Banana</h3>
+                <p class="product-size">180ml</p>
+            </div>
+            <div class="product-bottom">
+                <span class="price">₵5.00</span>
+                <button class="add-btn" onclick="addToCart(16)">+ Add</button>
+            </div>
+        </div>
+
+        
+
+    </div>
+</main>
+
+<!-- EVENT BOOKING -->
+<section class="event-section" id="event-booking">
+    <div class="container event-card">
+        <div>
+            <h2>Planning an Event?</h2>
+            <p>Book FanMilk vendors for your special occasion.</p>
+        </div>
+
+        <form class="event-form" id="eventForm">
+            <input type="text" id="eventName" placeholder="Your Name" required>
+            <input type="tel" id="eventPhone" placeholder="Phone Number" required>
+            <input type="date" id="eventDate" required>
+            <button class="btn-primary" type="submit">Book Vendor</button>
+        </form>
+    </div>
+</section>
+
+<!-- CART -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button class="close-btn" id="closeCartBtn">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+
+        <div class="form-group">
+            <label for="deliveryZone">Delivery Area</label>
+            <select id="deliveryZone">
+                <option value="15">Accra Central / Dansoman / Osu - ₵15</option>
+                <option value="20">East Legon / Madina / Spintex - ₵20</option>
+                <option value="25">Tema / Ashaiman - ₵25</option>
+                <option value="25">Kasoa / Weija - ₵25</option>
+            </select>
+        </div>
+
+        <div class="totals">
+            <div class="row">
+                <span>Subtotal</span>
+                <span id="subtotalText">₵0.00</span>
+            </div>
+
+            <div class="row">
+                <span>Delivery</span>
+                <span id="deliveryText">₵0.00</span>
+            </div>
+
+            <div class="row total-row">
+                <span>Total</span>
+                <span id="totalText">₵0.00</span>
+            </div>
+        </div>
+
+        <button class="btn-primary full-width" id="proceedCheckoutBtn">
+            Proceed to Checkout
+        </button>
+    </div>
+</div>
+
+<!-- CHECKOUT -->
+<div class="modal" id="checkoutModal">
+    <div class="modal-content">
+
+        <div class="modal-header">
+            <h2>Checkout</h2>
+            <button class="close-btn" id="closeModalBtn">&times;</button>
+        </div>
+
+        <form id="paymentForm">
+
+            <div class="form-group">
+                <label for="custName">Full Name</label>
+                <input type="text" id="custName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="custAddress">Delivery Address</label>
+                <input type="text" id="custAddress" required>
+            </div>
+
+            <div class="form-group">
+                <label for="paymentMethod">Payment Method</label>
+                <select id="paymentMethod" required>
+                    <option value="MTN MoMo">MTN MoMo</option>
+                    <option value="Telecel Cash">Telecel Cash</option>
+                    <option value="Visa/Mastercard">Visa/Mastercard</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="paymentAccount">Payment Number / Account</label>
+                <input type="text" id="paymentAccount" required>
+            </div>
+
+            <button type="submit" class="btn-primary full-width" id="payNowBtn">
+                Place Order
+            </button>
+
+        </form>
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="app.js"></script>
+<footer>© 2026 FanMilk. All rights reserved.</footer>
+
+</body>
+</html>
